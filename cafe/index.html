@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кав'ярня Aroma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <div class="preloader" id="preloader">
+    <div class="preloader__cup"></div>
+    <div class="preloader__bar"><div class="preloader__fill"></div></div>
+    <span class="preloader__label">Aroma Coffee</span>
+  </div>
+
+  <div class="mob-overlay" id="mobOverlay">
+    <button class="mob-overlay__close" id="mobClose">✕</button>
+    <nav class="mob-overlay__nav">
+      <a href="#hero"    class="mob-link" data-close>Головна</a>
+      <a href="#why"     class="mob-link" data-close>Про нас</a>
+      <a href="#gallery" class="mob-link" data-close>Галерея</a>
+      <a href="#menu"    class="mob-link" data-close>Меню</a>
+      <a href="#blends"  class="mob-link" data-close>Бленди</a>
+      <a href="#contact" class="mob-link" data-close>Контакти</a>
+    </nav>
+    <p class="mob-overlay__phone">+38 012 345 67 89</p>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="navbar__logo"> Aroma</a>
+    <ul class="navbar__links">
+      <li><a href="#why"     class="nav-link">Про нас</a></li>
+      <li><a href="#gallery" class="nav-link">Галерея</a></li>
+      <li><a href="#menu"    class="nav-link">Меню</a></li>
+      <li><a href="#blends"  class="nav-link">Бленди</a></li>
+      <li><a href="#contact" class="nav-link">Контакти</a></li>
+    </ul>
+    <a href="tel:+380123456789" class="navbar__cta">Замовити дзвінок</a>
+    <button class="burger" id="burgerBtn">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero__bg" id="heroBg">
+      <div class="hero__slide active" style="background-image:url(images/coffee1.jpg)"></div>
+      <div class="hero__slide"       style="background-image:url(images/coffee4.jpg)"></div>
+      <div class="hero__slide"       style="background-image:url(images/coffee7.jpg)"></div>
+    </div>
+    <div class="hero__vignette"></div>
+    <div class="hero__content">
+      <p class="hero__eye">Справжній смак щодня</p>
+      <h1 class="hero__title">
+        <span class="hw">Справжня</span>
+        <span class="hw"><em>кава</em> в</span>
+        <span class="hw">серці міста</span>
+      </h1>
+      <p class="hero__sub">Місце де кожен ковток — це натхнення і тепло</p>
+      <div class="hero__btns">
+        <a href="#menu"    class="btn btn--gold">Переглянути меню</a>
+        <a href="#gallery" class="btn btn--outline">Наша галерея</a>
+      </div>
+    </div>
+    <div class="hero__dots" id="heroDots">
+      <button class="hdot active" data-i="0"></button>
+      <button class="hdot" data-i="1"></button>
+      <button class="hdot" data-i="2"></button>
+    </div>
+    <div class="scroll-hint"><div class="scroll-hint__line"></div><span>scroll</span></div>
+  </section>
+
+ 
+
+  <main>
+    <!-- <section class="why" id="why">
+      <div class="container">
+        <div class="why__left">
+          <p class="eyebrow reveal">Чому обирають нас</p>
+          <h2 class="section-title reveal">Більше ніж<br>просто <em>кава</em></h2>
+          <p class="why__desc reveal">Ми — невелика кав'ярня з великою душею. Кожна чашка готується з відданістю якості та повагою до кавового зерна.</p>
+          <ul class="why__list">
+            <li class="why__item reveal" style="--d:0.1s"><div class="why__icon"></i></div><div><strong>Висока якість зерна</strong><p>Відбираємо найкращі зерна з усього світу</p></div></li>
+            <li class="why__item reveal" style="--d:0.22s"><div class="why__icon"></div><div><strong>Професійні баристи</strong><p>Команда з 5+ років досвіду у спешіалті каві</p></div></li>
+            <li class="why__item reveal" style="--d:0.34s"><div class="why__icon"></div><div><strong>Тепла атмосфера</strong><p>Місце де час зупиняється за чашкою кави</p></div></li>
+          </ul>
+        </div
+        <div class="why__right">
+          <div class="why__img-big reveal reveal--right"><img src="images/coffee4.jpg" alt="Кава в руках" loading="lazy"></div>
+          <div class="why__img-sm reveal reveal--up"><img src="images/coffee2.jpg" alt="Кавові зерна" loading="lazy"></div>
+          <div class="why__badge reveal"><b>5+</b><span>років</span></div>
+          <div class="float-cup"></div>
+        </div>
+      
+    </section> -->
+
+
+
+
+    <section class="why" id="why">
+  <div class="container">
+    <div class="why__left">
+      <p class="eyebrow reveal">Чому обирають нас</p>
+      <h2 class="section-title reveal">Більше ніж<br>просто <em>кава</em></h2>
+      <p class="why__desc reveal">Ми — невелика кав'ярня з великою душею. Кожна чашка готується з відданістю якості та повагою до кавового зерна.</p>
+      <ul class="why__list">
+        <li class="why__item reveal" style="--d:0.1s">
+          <div class="why__icon">
+            <i class="fa-solid fa-thumbs-up"></i>
+          </div>
+          <div>
+            <strong>Висока якість зерна</strong>
+            <p>Відбираємо найкращі зерна з усього світу</p>
+          </div>
+        </li>
+        <li class="why__item reveal" style="--d:0.22s">
+          <div class="why__icon">
+            <i class="fa-brands fa-java"></i>
+          </div>
+          <div>
+            <strong>Професійні баристи</strong>
+            <p>Команда з 5+ років досвіду у спеціалії каві</p>
+          </div>
+        </li>
+        <li class="why__item reveal" style="--d:0.34s">
+          <div class="why__icon">
+            <i class="fa-solid fa-person"></i>
+          </div>
+          <div>
+            <strong>Тепла атмосфера</strong>
+            <p>Місце де час зупиняється за чашкою кави</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="why__right">
+      <div class="why__img-big reveal reveal--right">
+        <img src="images/coffee4.jpg" alt="Кава в руках" loading="lazy">
+      </div>
+      <div class="why__img-sm reveal reveal--up">
+        <img src="images/coffee2.jpg" alt="Кавові зерна" loading="lazy">
+      </div>
+      <div class="why__badge reveal">
+        <b>5+</b><span>років</span>
+      </div>
+      <div class="float-cup"></div>
+    </div>
+  </div>
+</section>
+
+    <div class="stats-bar">
+      <div class="stat reveal" style="--d:0s"><b class="sn" data-target="12000">0</b><span>Задоволених гостей</span></div>
+      <div class="stat reveal" style="--d:0.15s"><b class="sn" data-target="4">0</b><span>Локації у місті</span></div>
+      <div class="stat reveal" style="--d:0.3s"><b class="sn" data-target="30">0</b><span>Видів кави</span></div>
+      <div class="stat reveal" style="--d:0.45s"><b class="sn" data-target="5">0</b><span>Років роботи</span></div>
+    </div>
+
+    <section class="gallery" id="gallery">
+      <div class="gallery__head reveal">
+        <p class="eyebrow eyebrow--light">Наша атмосфера</p>
+        <h2 class="section-title section-title--light">Фотогалерея</h2>
+      </div>
+      <div class="gallery__grid">
+        <div class="g-item g-item--tall reveal" data-idx="0"><img src="images/coffee1.jpg" alt="Кава" loading="lazy"><div class="g-over"><span></span></div></div>
+        <div class="g-item reveal" style="--d:0.1s" data-idx="1"><img src="images/coffee2.jpg" alt="Зерна" loading="lazy"><div class="g-over"><span></span></div></div>
+        <div class="g-item reveal" style="--d:0.2s" data-idx="2"><img src="images/coffee3.jpg" alt="Напої" loading="lazy"><div class="g-over"><span></span></div></div>
+        <div class="g-item g-item--wide reveal" style="--d:0.1s" data-idx="3"><img src="images/coffee5.jpg" alt="Еспресо" loading="lazy"><div class="g-over"><span></span></div></div>
+        <div class="g-item reveal" style="--d:0.2s" data-idx="4"><img src="images/coffee6.jpg" alt="Кава з печивом" loading="lazy"><div class="g-over"><span></span></div></div>
+        <div class="g-item reveal" style="--d:0.3s" data-idx="5"><img src="images/coffee7.jpg" alt="Капучіно" loading="lazy"><div class="g-over"><span></span></div></div>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox">
+      <button class="lb-close" id="lbClose">✕</button>
+      <button class="lb-arr lb-prev" id="lbPrev">‹</button>
+      <div class="lb-wrap"><img id="lbImg" src="" alt=""></div>
+      <button class="lb-arr lb-next" id="lbNext">›</button>
+      <div class="lb-counter" id="lbCount"></div>
+    </div>
+
+    <section class="menu-sec" id="menu">
+      <div class="container">
+        <div class="menu-sec__head">
+          <div class="reveal"><p class="eyebrow">Що ми пропонуємо</p><h2 class="section-title">Наше <em>меню</em></h2></div>
+          <div class="tabs reveal">
+            <button class="tab is-active" data-cat="classics">Класика</button>
+            <button class="tab" data-cat="seasonal">Сезонне</button>
+            <button class="tab" data-cat="specialty">Спешіалті</button>
+          </div>
+        </div>
+        <div class="menu-grid" id="menuGrid">
+          <article class="m-card" data-cat="classics"><div class="m-card__img"><img src="images/coffee1.jpg" alt="Капучіно" loading="lazy"><span class="m-tag">Popular</span></div><div class="m-body"><h3>Капучіно</h3><p>Вершковий та гладкий</p><div class="m-foot"><span class="mprice">$4.00</span><button class="btn btn--sm btn--gold add-cart" data-name="Капучіно" data-price="4.00">+ В кошик</button></div></div></article>
+          <article class="m-card" data-cat="classics"><div class="m-card__img"><img src="images/coffee5.jpg" alt="Еспресо" loading="lazy"></div><div class="m-body"><h3>Еспресо</h3><p>Чистий та інтенсивний</p><div class="m-foot"><span class="mprice">$2.50</span><button class="btn btn--sm btn--gold add-cart" data-name="Еспресо" data-price="2.50">+ В кошик</button></div></div></article>
+          <article class="m-card" data-cat="classics"><div class="m-card__img"><img src="images/coffee7.jpg" alt="Американо" loading="lazy"></div><div class="m-body"><h3>Американо</h3><p>М'який та збалансований</p><div class="m-foot"><span class="mprice">$3.00</span><button class="btn btn--sm btn--gold add-cart" data-name="Американо" data-price="3.00">+ В кошик</button></div></div></article>
+          <article class="m-card" data-cat="seasonal" hidden><div class="m-card__img"><img src="images/coffee6.jpg" alt="Карамельний макіато" loading="lazy"><span class="m-tag m-tag--new">New</span></div><div class="m-body"><h3>Карамельний макіато</h3><p>Солодкий та тягучий</p><div class="m-foot"><span class="mprice">$4.50</span><button class="btn btn--sm btn--gold add-cart" data-name="Карамельний макіато" data-price="4.50">+ В кошик</button></div></div></article>
+          <article class="m-card" data-cat="seasonal" hidden><div class="m-card__img"><img src="images/coffee3.jpg" alt="Гарбузовий лате" loading="lazy"></div><div class="m-body"><h3>Гарбузовий лате</h3><p>Осіннє тепло у кожному ковтку</p><div class="m-foot"><span class="mprice">$5.00</span><button class="btn btn--sm btn--gold add-cart" data-name="Гарбузовий лате" data-price="5.00">+ В кошик</button></div></div></article>
+          <article class="m-card" data-cat="specialty" hidden><div class="m-card__img"><img src="images/coffee5.jpg" alt="Cold Brew" loading="lazy"><span class="m-tag m-tag--pick">Chef's pick</span></div><div class="m-body"><h3>Cold Brew</h3><p>18 годин холодного настою</p><div class="m-foot"><span class="mprice">$5.50</span><button class="btn btn--sm btn--gold add-cart" data-name="Cold Brew" data-price="5.50">+ В кошик</button></div></div></article>
+          <article class="m-card" data-cat="specialty" hidden><div class="m-card__img"><img src="images/coffee4.jpg" alt="Pour Over" loading="lazy"></div><div class="m-body"><h3>Pour Over</h3><p>Ручне заварювання</p><div class="m-foot"><span class="mprice">$6.00</span><button class="btn btn--sm btn--gold add-cart" data-name="Pour Over" data-price="6.00">+ В кошик</button></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <div class="toast" id="toast"></div>
+
+    <section class="blends" id="blends">
+      <div class="blends__bg"></div>
+      <div class="container">
+        <p class="eyebrow eyebrow--light reveal">Наші сорти</p>
+        <h2 class="section-title section-title--light reveal">Кавові <em>бленди</em></h2>
+        <div class="blends__row" id="blendsRow">
+          <div class="b-card reveal" style="--d:0s"><span class="b-num">01</span><h3>Guatemala</h3><p>Легке обсмажування, цитрусові ноти</p><div class="b-bar"><div class="b-fill" data-w="65"></div></div><small>Інтенсивність 65%</small></div>
+          <div class="b-card reveal" style="--d:0.12s"><span class="b-num">02</span><h3>Brazil</h3><p>Темне обсмажування, горіхові нотки</p><div class="b-bar"><div class="b-fill" data-w="85"></div></div><small>Інтенсивність 85%</small></div>
+          <div class="b-card reveal" style="--d:0.24s"><span class="b-num">03</span><h3>Ethiopia</h3><p>Середнє обсмажування, квіткові аромати</p><div class="b-bar"><div class="b-fill" data-w="75"></div></div><small>Інтенсивність 75%</small></div>
+          <div class="b-card reveal" style="--d:0.36s"><span class="b-num">04</span><h3>Colombia</h3><p>Карамель та шоколад</p><div class="b-bar"><div class="b-fill" data-w="80"></div></div><small>Інтенсивність 80%</small></div>
+        </div>
+        <div class="blends__arrows"><button class="arr-btn" id="bPrev">←</button><button class="arr-btn" id="bNext">→</button></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__left reveal">
+          <p class="eyebrow">Зв'яжіться з нами</p>
+          <h2 class="section-title">Завітайте<br>до <em>нас</em></h2>
+          <ul class="contact__info">
+            <li><span>📍</span>вул. Кавова 12, Київ</li>
+            <li><span>📞</span>+38 012 345 67 89</li>
+            <li><span>🕐</span>Пн–Нд: 08:00–22:00</li>
+            <li><span>✉️</span>hello@aromacoffee.ua</li>
+          </ul>
+          <div class="contact__socials">
+            <a href="#" class="soc-link">Instagram</a>
+            <a href="#" class="soc-link">Facebook</a>
+            <a href="#" class="soc-link">TikTok</a>
+          </div>
+        </div>
+        <form class="contact__form reveal" style="--d:0.18s" id="cForm">
+          <div class="f-group"><input type="text" id="fn" placeholder=" " required><label for="fn">Ваше ім'я</label><div class="f-line"></div></div>
+          <div class="f-group"><input type="tel" id="fp" placeholder=" " required><label for="fp">Телефон</label><div class="f-line"></div></div>
+          <div class="f-group"><textarea id="fm" placeholder=" " rows="4"></textarea><label for="fm">Повідомлення</label><div class="f-line"></div></div>
+          <button type="submit" class="btn btn--gold btn--full">Надіслати повідомлення →</button>
+          <p class="f-success" id="fSuccess">Дякуємо! Ми зв'яжемось з вами незабаром.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div><p class="footer__logo"> Aroma</p><p class="footer__tag">Справжня кава в серці міста</p></div>
+      <nav class="footer__nav">
+        <a href="#why">Про нас</a><a href="#gallery">Галерея</a>
+        <a href="#menu">Меню</a><a href="#blends">Бленди</a><a href="#contact">Контакти</a>
+      </nav>
+      <p class="footer__copy">© 2025 Aroma Coffee</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
